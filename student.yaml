@@ -1,0 +1,17 @@
+- first_name: "Devendrareddy"
+  lastName: "C"
+  dob: 14-06-2000
+  # - is for list
+  addresses:
+  - type: permanent
+    doorNo: 20-14,
+    streetName: tirumala nagar
+    city: Tirupati
+  - type: temporary
+    doorNo: 820-14,
+    streetName: tirumala nagar
+    city: Tirupati
+  skills:
+    OS: Linux
+    IDE: VsCode
+    CM: ansible

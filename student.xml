@@ -1,0 +1,17 @@
+<Student>
+    <firstName>Devendrareddy</firstName>
+    <lastName>C</lastName>
+    <dob>14-06-2000</dob>
+    <addresses>
+        <address type="temporary">
+            <doorNo>820-14</doorNo>
+            <streetName>tirumala nagar</streetName>
+            <city>Tirupati</city>
+        </address>
+        <address type="permanent">
+            <doorNo>20-14</doorNo>
+            <streetName>tirumala nagar</streetName>
+            <city>Tirupati</city>
+        </address>
+    </addresses>
+</Student>
