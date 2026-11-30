@@ -10,4 +10,4 @@
     service:
       name: nginx
       state: started
-      enble: yes
+      enable: yes
