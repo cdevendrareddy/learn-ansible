@@ -1,0 +1,24 @@
+- name: PlAYBOOK-1
+  hosts: local
+  connection: local
+  tasks:
+  - name: playbook-1 and task-1
+    debug:
+      msg: "Hello from playbook-1 and task-1"
+  - name: playbook-1 and task-2
+    debug:
+      msg: "Hello from playbook-1 and task-2"
+      
+- name: PLAYBOOK-2
+  hosts: local
+  connection: local
+  tasks:
+  - name: playbook-2 and task-1
+    debug:
+      msg: "hello from playbook-2 and task-1"
+  - name: playbook-2 and task-2
+    debug:
+      msg: "hello from playbook-2 and task-2"
+
+  
+
