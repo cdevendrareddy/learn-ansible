@@ -1,4 +1,4 @@
-- name: Demo on ttask level variables
+- name: Demo on task level variables
   hosts: local
   connection: local
   vars:

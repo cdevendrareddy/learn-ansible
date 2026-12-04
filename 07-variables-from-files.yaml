@@ -1,0 +1,9 @@
+- name: Demo on variables from files
+  hosts: local
+  connection: local
+  vars_files:
+    - course.yaml
+  tasks:
+  - name: print the course details
+    debug:
+      msg: "HI I'm learning {{ course }} from {{ trainer }} and the duration is {{ duration }}"
