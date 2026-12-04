@@ -1,0 +1,14 @@
+- name: Demo on ttask level variables
+  hosts: local
+  connection: local
+  vars:
+    property: "100acres"
+  tasks:
+  - name: print the property details
+    debug:
+      msg: "HI I got {{property}} from my father"
+  - name: print the property details with task level variable
+    vars: 
+      property: "200acres"
+    debug:
+      msg: "HI I got {{property}} from my father"
